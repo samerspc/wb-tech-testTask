@@ -9,7 +9,7 @@
 - **Material-UI** 
 - **Redux Toolkit** 
 - **Redux Thunk** 
-- **React Router v6** - клиентская маршрутизация
+- **React Router v6**
 
 ## Архитектура
 
